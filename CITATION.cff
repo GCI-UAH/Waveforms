@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated CB-FMT superimposed-training paper."
+title: "Waveforms — CB-FMT"
+type: software
+authors:
+  - family-names: "Chen-Hu"
+    given-names: "Kun"
+license: EUPL-1.2
+references:
+  - type: article
+    authors:
+      - family-names: "Chen-Hu"
+        given-names: "Kun"
+      - family-names: "García"
+        given-names: "M. J. F. G."
+      - family-names: "Tonello"
+        given-names: "A. M."
+      - family-names: "García Armada"
+        given-names: "A."
+    title: "Pilot Pouring in Superimposed Training for Channel Estimation in CB-FMT"
+    journal: "IEEE Transactions on Wireless Communications"
+    volume: 20
+    issue: 6
+    start: 3366
+    end: 3380
+    year: 2021
+    doi: "10.1109/TWC.2021.3049530"
